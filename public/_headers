@@ -1,0 +1,7 @@
+/*.wasm
+  Content-Type: application/wasm
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Content-Security-Policy: frame-ancestors 'self' https://evaoo.com https://www.evaoo.com http://localhost:* http://127.0.0.1:*;

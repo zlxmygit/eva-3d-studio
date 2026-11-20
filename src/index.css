@@ -1,0 +1,219 @@
+@import 'tailwindcss';
+
+/* ------------------------------------------------------------------ *
+   Design tokens (EVAOO Tech Blue Accent System)
+ * ------------------------------------------------------------------ */
+@theme {
+  --color-shell: #0d0e10;
+  --color-panel: #15171a;
+  --color-raised: #1c1f23;
+  --color-hover: #23272c;
+  --color-well: #0a0b0c;
+
+  --color-line: #2a2e33;
+  --color-line-strong: #3b4147;
+
+  --color-ink: #dfe2e6;
+  --color-ink-dim: #949aa1;
+  --color-ink-faint: #636a71;
+
+  --color-accent: #3b82f6;
+  --color-accent-dim: #2563eb;
+  --color-accent-wash: rgba(37, 99, 235, 0.16);
+
+  --color-danger: #ef4444;
+  --color-ok: #10b981;
+
+  --font-ui:
+    'Source Sans 3 Variable', -apple-system, BlinkMacSystemFont, 'PingFang SC',
+    'Microsoft YaHei', 'Segoe UI', system-ui, sans-serif;
+
+  --text-micro: 12px;
+  --text-label: 13px;
+  --text-ctl: 14px;
+  --text-title: 15px;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+}
+
+/* Tech Blue accent fills carry crisp white text for high contrast. */
+.eva-accent-fill:not([data-disabled]),
+.eva-accent-fill:not([data-disabled]) *,
+.eva-emph[data-selected]:not([data-disabled]),
+.eva-emph[data-selected]:not([data-disabled]) * {
+  color: #ffffff !important;
+}
+
+.eva-section {
+  border-bottom: 1px solid var(--color-line);
+}
+
+/* Section headers at the height of a scene-tree row. */
+.eva-section button[aria-expanded] {
+  min-height: 32px;
+}
+
+.eva-slider output {
+  display: none;
+}
+
+:root {
+  --s2-font-family-sans: var(--font-ui);
+  --s2-font-size-base: 16;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    min-width: 0;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    overflow: hidden;
+  }
+
+  body {
+    background: var(--color-shell);
+    color: var(--color-ink);
+    font-family: var(--font-ui);
+    font-size: var(--text-ctl);
+    line-height: 1.35;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  input,
+  button,
+  select,
+  textarea {
+    font: inherit;
+    color: inherit;
+  }
+
+  [data-num],
+  input[type='text'],
+  input[type='number'] {
+    font-variant-numeric: tabular-nums;
+  }
+
+  :focus-visible {
+    outline: 1px solid var(--color-accent);
+    outline-offset: 1px;
+  }
+
+  button {
+    cursor: pointer;
+    background: none;
+    border: 0;
+    padding: 0;
+  }
+
+  button:disabled {
+    cursor: default;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #2f343a;
+    border: 3px solid transparent;
+    background-clip: content-box;
+    border-radius: 5px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #3f454c;
+    background-clip: content-box;
+  }
+  ::-webkit-scrollbar-corner {
+    background: transparent;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #2f343a transparent;
+  }
+
+  canvas {
+    display: block;
+    touch-action: none;
+  }
+
+  input[type='color'] {
+    -webkit-appearance: none;
+    appearance: none;
+    padding: 0;
+    border: 0;
+    background: none;
+    cursor: pointer;
+  }
+  input[type='color']::-webkit-color-swatch-wrapper {
+    padding: 0;
+  }
+  input[type='color']::-webkit-color-swatch {
+    border: 0;
+    border-radius: 1px;
+  }
+  input[type='color']::-moz-color-swatch {
+    border: 0;
+    border-radius: 1px;
+  }
+
+  input[type='number']::-webkit-outer-spin-button,
+  input[type='number']::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+  input[type='number'] {
+    -moz-appearance: textfield;
+  }
+
+  select {
+    -webkit-appearance: none;
+    appearance: none;
+  }
+}
+
+@layer utilities {
+  .scroll-y {
+    overflow-y: auto;
+    overflow-x: hidden;
+    overscroll-behavior: contain;
+  }
+
+  .hairline-t {
+    border-top: 1px solid var(--color-line);
+  }
+  .hairline-b {
+    border-bottom: 1px solid var(--color-line);
+  }
+  .hairline-l {
+    border-left: 1px solid var(--color-line);
+  }
+  .hairline-r {
+    border-right: 1px solid var(--color-line);
+  }
+
+  .no-drag {
+    -webkit-user-select: none;
+    user-select: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
