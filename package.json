@@ -16,31 +16,31 @@
     "check": "npm run build && node tests/smoke.mjs"
   },
   "dependencies": {
-    "@fontsource-variable/source-sans-3": "^5.3.1",
-    "@fontsource/pinyon-script": "^5.3.0",
-    "@react-spectrum/s2": "^1.8.2",
+    "@fontsource-variable/source-sans-3": "^5.3.2",
+    "@fontsource/pinyon-script": "^5.3.1",
+    "@react-spectrum/s2": "^1.9.0",
     "@react-three/drei": "^10.7.9",
-    "@react-three/fiber": "^9.8.1",
+    "@react-three/fiber": "^9.8.2",
     "occt-import-js": "^0.0.23",
-    "react": "^19.3.0",
-    "react-dom": "^19.3.0",
-    "three": "^0.186.1",
-    "three-gpu-pathtracer": "^0.0.27",
-    "three-mesh-bvh": "^0.9.16",
-    "zustand": "^5.0.15"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0",
+    "three-gpu-pathtracer": "0.0.28",
+    "three-mesh-bvh": "^0.9.18",
+    "zustand": "^5.1.0"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "^4.3.3",
-    "@types/react": "^19.3.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "@types/three": "^0.186.0",
-    "@vitejs/plugin-react": "^6.1.2",
-    "playwright": "^1.64.0",
-    "tailwindcss": "^4.3.3",
-    "typescript": "^5.9.3",
-    "vite": "^8.3.4"
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "playwright": "^1.66.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
   },
   "overrides": {
-    "three-mesh-bvh": "^0.9.16"
+    "three-mesh-bvh": "^0.9.18"
   }
 }
